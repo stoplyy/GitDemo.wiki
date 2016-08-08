@@ -69,6 +69,8 @@ git 命令行中输入 `git remote add upstream [服务器远程仓库url] ` 本
 4. 输入提交信息    
 5. 选择并点击**全部提交**
 
+![201](https://cloud.githubusercontent.com/assets/19727083/17473457/2d88d434-5d83-11e6-9ce3-11b6143dac69.jpg)    
+![202](https://cloud.githubusercontent.com/assets/19727083/17473472/3d325568-5d83-11e6-8fb6-b0cc7c360a6a.jpg)    
 #### 同步master分支    
 ```
 git checkout master
